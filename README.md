@@ -77,7 +77,7 @@ The analysis explored:
 - Churn by gender
 - Overall customer churn distribution.
  <img src="screenshots/01_churn_distribution.png">
- 
+
 - Churn by contract type.
   <img src="screenshots/02_churn_by_contract.png" >
     
@@ -91,6 +91,10 @@ The analysis explored:
   <img src="screenshots/04_monthly_charges_distribution.png">
   
 - Average customer tenure by churn status.
+  <img src="screenshots/03_churn_by_tenure.png" >
+  
+- correlation heatmap.
+  <img src="screenshots/07_correlation_heatmap.png" >
 
 
 ### Task 5: Data Visualization
