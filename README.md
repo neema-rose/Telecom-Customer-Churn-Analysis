@@ -151,8 +151,6 @@ Developed an interactive Power BI dashboard with two pages:
 - Review pricing and service packages to improve customer satisfaction.
 - Collect customer feedback and address service-related concerns.
 
-*Note: These findings represent descriptive associations in the sample dataset and do not establish causation.*
-
 ### Task 8: GitHub README and Presentation
 
 **Activities Completed:**
